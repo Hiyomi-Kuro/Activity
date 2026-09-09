@@ -3,6 +3,7 @@ package com.kaori.activity
 import android.content.ComponentName
 import android.content.Intent
 import android.os.Bundle
+import android.os.Process
 import android.text.InputType
 import android.view.ViewGroup
 import android.widget.Button
@@ -122,7 +123,7 @@ class MainActivity : AppCompatActivity() {
                     .edit()
                     .putString(KEY_PACKAGE, packageName)
                     .putString(KEY_ACTIVITY, normalizedActivity)
-                    .apply()
+                    .commit()
 
                 Toast.makeText(
                     this,
@@ -130,6 +131,8 @@ class MainActivity : AppCompatActivity() {
                     Toast.LENGTH_SHORT
                 ).show()
             }
+            finishAndRemoveTask()
+            Process.killProcess(Process.myPid())
         } catch (e: Exception) {
             Toast.makeText(
                 this,
