@@ -1,39 +1,39 @@
-com.kaori.activity.app-appcompat-1.7.1-0 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\04009ede9d6e5e66fa1bee2a54d956b0\transformed\appcompat-1.7.1\res
-com.kaori.activity.app-core-ktx-1.17.0-1 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\0ab8f6b89a48ed79612dad87d4dbe4b2\transformed\core-ktx-1.17.0\res
-com.kaori.activity.app-lifecycle-process-2.6.2-2 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\1a46feff8b4d45904bb5fa1d72c934af\transformed\lifecycle-process-2.6.2\res
-com.kaori.activity.app-core-viewtree-1.0.0-3 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\421b54c6fef0a2d9a504fab2769eb7b4\transformed\core-viewtree-1.0.0\res
-com.kaori.activity.app-core-runtime-2.2.0-4 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\4323d76ca551ceb6f106bd5167e386dc\transformed\core-runtime-2.2.0\res
-com.kaori.activity.app-profileinstaller-1.4.0-5 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\472b9542448b7d682b316b3295c28cca\transformed\profileinstaller-1.4.0\res
-com.kaori.activity.app-graphics-shapes-release-6 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\49d18b578a7be6053daab0a9ceec76e0\transformed\graphics-shapes-release\res
-com.kaori.activity.app-drawerlayout-1.1.1-7 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\4c06709fc3f210e594aba38358fd3f01\transformed\drawerlayout-1.1.1\res
-com.kaori.activity.app-lifecycle-livedata-2.6.2-8 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\4c54866325bb4dc17a54fd915fff2a40\transformed\lifecycle-livedata-2.6.2\res
-com.kaori.activity.app-recyclerview-1.2.1-9 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\50369578c54151c2d3b9c409bb74edbe\transformed\recyclerview-1.2.1\res
-com.kaori.activity.app-lifecycle-viewmodel-savedstate-2.6.2-10 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\5104e016bd1630e6f994dad78fbca84c\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
-com.kaori.activity.app-emoji2-views-helper-1.3.0-11 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\5f3fd29b47b9c0e7d0acedbbc34c1c85\transformed\emoji2-views-helper-1.3.0\res
-com.kaori.activity.app-activity-1.8.0-12 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\60f352de5e79ffc144d1f62d0f4a55fe\transformed\activity-1.8.0\res
-com.kaori.activity.app-fragment-1.5.4-13 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\75d2d28e4d2a8651824a04b0ec0fb074\transformed\fragment-1.5.4\res
-com.kaori.activity.app-material-1.13.0-14 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\77557d0e1428f1530ac883fbf5b38581\transformed\material-1.13.0\res
-com.kaori.activity.app-coordinatorlayout-1.1.0-15 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\780f781d5f41bfa9e421b13535ad3d00\transformed\coordinatorlayout-1.1.0\res
-com.kaori.activity.app-cardview-1.0.0-16 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\7a4ff8d3fd7c025342d21d0f9ed86d9b\transformed\cardview-1.0.0\res
-com.kaori.activity.app-tracing-1.2.0-17 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\8270a0b1e4cb721982e45de9a5f68d23\transformed\tracing-1.2.0\res
-com.kaori.activity.app-annotation-experimental-1.4.1-18 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\88da36434f2853a3407bcf805407b922\transformed\annotation-experimental-1.4.1\res
-com.kaori.activity.app-dynamicanimation-1.1.0-19 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\a1c4d0cd3c8a5d16f1dec40f698a688c\transformed\dynamicanimation-1.1.0\res
-com.kaori.activity.app-viewpager2-1.0.0-20 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\b3d8c7098f0ec4bd7c90b791a2478da3\transformed\viewpager2-1.0.0\res
-com.kaori.activity.app-lifecycle-runtime-2.6.2-21 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\bf0b22c149795cac5fdb74478f6b2e8c\transformed\lifecycle-runtime-2.6.2\res
-com.kaori.activity.app-core-1.17.0-22 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\c19186710bf30d6677389fb63ad7ad90\transformed\core-1.17.0\res
-com.kaori.activity.app-transition-1.5.0-23 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\cc6225e75a071e6ddef27d0fd1321edb\transformed\transition-1.5.0\res
-com.kaori.activity.app-startup-runtime-1.1.1-24 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\d0ee09c34e7fc2bddae35d070f63f4d5\transformed\startup-runtime-1.1.1\res
-com.kaori.activity.app-lifecycle-viewmodel-2.6.2-25 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\d179955604150a981fa0c7bde1351d24\transformed\lifecycle-viewmodel-2.6.2\res
-com.kaori.activity.app-appcompat-resources-1.7.1-26 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\d9cf2046da1efd4161cd2c77fd1859d9\transformed\appcompat-resources-1.7.1\res
-com.kaori.activity.app-lifecycle-livedata-core-2.6.2-27 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\e031fac5beeec72c3aa293f2c2d0ce0c\transformed\lifecycle-livedata-core-2.6.2\res
-com.kaori.activity.app-constraintlayout-2.2.1-28 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\f5faf5792338ce10c97c8f68b60aea2b\transformed\constraintlayout-2.2.1\res
-com.kaori.activity.app-emoji2-1.3.0-29 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\f78833941e912719ca0c4332903859cc\transformed\emoji2-1.3.0\res
-com.kaori.activity.app-savedstate-1.2.1-30 C:\Users\Kaori Izuki\.gradle\caches\8.13\transforms\f8d7e9f8cd9417e768350c049862641f\transformed\savedstate-1.2.1\res
-com.kaori.activity.app-pngs-31 D:\Download\GitHub\Activity\app\build\generated\res\pngs\debug
-com.kaori.activity.app-resValues-32 D:\Download\GitHub\Activity\app\build\generated\res\resValues\debug
-com.kaori.activity.app-updated_navigation_xml-33 D:\Download\GitHub\Activity\app\build\generated\updated_navigation_xml\debug
-com.kaori.activity.app-packageDebugResources-34 D:\Download\GitHub\Activity\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.kaori.activity.app-packageDebugResources-35 D:\Download\GitHub\Activity\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.kaori.activity.app-debug-36 D:\Download\GitHub\Activity\app\build\intermediates\merged_res\debug\mergeDebugResources
-com.kaori.activity.app-debug-37 D:\Download\GitHub\Activity\app\src\debug\res
-com.kaori.activity.app-main-38 D:\Download\GitHub\Activity\app\src\main\res
+com.kaori.activity.app-recyclerview-1.2.1-0 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/034da92cee5be40ab2daa3f3400f50d8/transformed/recyclerview-1.2.1/res
+com.kaori.activity.app-viewpager2-1.0.0-1 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/0689283e2a8ed5ec4c4d31478a5e5fa4/transformed/viewpager2-1.0.0/res
+com.kaori.activity.app-lifecycle-process-2.6.2-2 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/0f1585e9cf9b21805e5f8dbc32a571a6/transformed/lifecycle-process-2.6.2/res
+com.kaori.activity.app-lifecycle-livedata-core-2.6.2-3 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/25df78abbb6c4ba59d7b5d4dc0812722/transformed/lifecycle-livedata-core-2.6.2/res
+com.kaori.activity.app-dynamicanimation-1.1.0-4 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/2d31b40cfa6c4e2372e38e566fa9156f/transformed/dynamicanimation-1.1.0/res
+com.kaori.activity.app-coordinatorlayout-1.1.0-5 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/2d6dc450bdca284096962ff57ce02b2a/transformed/coordinatorlayout-1.1.0/res
+com.kaori.activity.app-constraintlayout-2.2.1-6 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/3c6e086173c93fc8f08fbb3fdd880eb3/transformed/constraintlayout-2.2.1/res
+com.kaori.activity.app-core-1.17.0-7 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/40cb7625f31bd97c9caeb7cec08129c1/transformed/core-1.17.0/res
+com.kaori.activity.app-appcompat-resources-1.7.1-8 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/4299ea8e3320b41d748757bbc39a0b68/transformed/appcompat-resources-1.7.1/res
+com.kaori.activity.app-activity-1.8.0-9 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/4d031e7ceb4125588fbd9d6c75d59fbf/transformed/activity-1.8.0/res
+com.kaori.activity.app-drawerlayout-1.1.1-10 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/557120cc93d46a22ef42a61eab9aca70/transformed/drawerlayout-1.1.1/res
+com.kaori.activity.app-emoji2-views-helper-1.3.0-11 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/5932614182400d8c141ce80c81fe3b4f/transformed/emoji2-views-helper-1.3.0/res
+com.kaori.activity.app-lifecycle-viewmodel-savedstate-2.6.2-12 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/60a8ae22edf20c7facaab3c6eb85b094/transformed/lifecycle-viewmodel-savedstate-2.6.2/res
+com.kaori.activity.app-lifecycle-viewmodel-2.6.2-13 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/61612a03582f3a1c5092e0333de77a4d/transformed/lifecycle-viewmodel-2.6.2/res
+com.kaori.activity.app-core-ktx-1.17.0-14 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/64961ea6bc9b68fd53acddac39cc7c63/transformed/core-ktx-1.17.0/res
+com.kaori.activity.app-cardview-1.0.0-15 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/6745b5944acab1b4b5eedc4e64a42053/transformed/cardview-1.0.0/res
+com.kaori.activity.app-fragment-1.5.4-16 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/7ba270a9c4c3a70e0a7faaa8adbcf7af/transformed/fragment-1.5.4/res
+com.kaori.activity.app-annotation-experimental-1.4.1-17 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/7f9dca03c45db1764a6489c15bad7cc7/transformed/annotation-experimental-1.4.1/res
+com.kaori.activity.app-transition-1.5.0-18 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/8111426cc98e32109553a6165de77fc0/transformed/transition-1.5.0/res
+com.kaori.activity.app-emoji2-1.3.0-19 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/848975b57b72d5e7c5e236fedc0b3923/transformed/emoji2-1.3.0/res
+com.kaori.activity.app-lifecycle-runtime-2.6.2-20 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/979b17ecaaed95e0ff0a1add3f9551c3/transformed/lifecycle-runtime-2.6.2/res
+com.kaori.activity.app-graphics-shapes-release-21 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/a0ab8986e16bd0b45af3aa379008e844/transformed/graphics-shapes-release/res
+com.kaori.activity.app-tracing-1.2.0-22 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/ac1b8f77a7940a6e2f6f0b1fc2b9393f/transformed/tracing-1.2.0/res
+com.kaori.activity.app-appcompat-1.7.1-23 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/ba9243b1266fd9f6fef650b3a2b6d4c5/transformed/appcompat-1.7.1/res
+com.kaori.activity.app-core-viewtree-1.0.0-24 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/c3d80abf7f1a09289427e844f23e6e29/transformed/core-viewtree-1.0.0/res
+com.kaori.activity.app-lifecycle-livedata-2.6.2-25 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/c671391a66e62032b263e572b8440ca4/transformed/lifecycle-livedata-2.6.2/res
+com.kaori.activity.app-profileinstaller-1.4.0-26 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/c6a2cedaacf65180dabf0c95da69e1dd/transformed/profileinstaller-1.4.0/res
+com.kaori.activity.app-core-runtime-2.2.0-27 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/d52c3dd47a28bc42e4cd08dcb919ad82/transformed/core-runtime-2.2.0/res
+com.kaori.activity.app-material-1.13.0-28 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/de07a6ceca51ffce2c0fee794b4962c5/transformed/material-1.13.0/res
+com.kaori.activity.app-startup-runtime-1.1.1-29 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/e4f1dff3dc27cd7e4b23bd23089f3392/transformed/startup-runtime-1.1.1/res
+com.kaori.activity.app-savedstate-1.2.1-30 /data/user/0/com.tom.rv2ide/files/home/.gradle/caches/9.0.0/transforms/f6c38d6621f643b75e0e0b6f6ae6dc26/transformed/savedstate-1.2.1/res
+com.kaori.activity.app-pngs-31 /storage/emulated/0/AndroidIDEProjects/Activity/app/build/generated/res/pngs/debug
+com.kaori.activity.app-resValues-32 /storage/emulated/0/AndroidIDEProjects/Activity/app/build/generated/res/resValues/debug
+com.kaori.activity.app-updated_navigation_xml-33 /storage/emulated/0/AndroidIDEProjects/Activity/app/build/generated/updated_navigation_xml/debug
+com.kaori.activity.app-packageDebugResources-34 /storage/emulated/0/AndroidIDEProjects/Activity/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.kaori.activity.app-packageDebugResources-35 /storage/emulated/0/AndroidIDEProjects/Activity/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.kaori.activity.app-debug-36 /storage/emulated/0/AndroidIDEProjects/Activity/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.kaori.activity.app-debug-37 /storage/emulated/0/AndroidIDEProjects/Activity/app/src/debug/res
+com.kaori.activity.app-main-38 /storage/emulated/0/AndroidIDEProjects/Activity/app/src/main/res
